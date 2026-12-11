@@ -36,6 +36,17 @@ h2 { margin-top: 36px; }
 .btn:hover { background: #B85A06; }
 footer { border-top: 1px solid #F1D7B5; text-align: center; padding: 24px 20px; color: #5E5A55; font-size: .92rem; }
 footer a { color: #1E2F73; }
+.hwrap { max-width: 860px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+header nav { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+header nav a { color: #FFE2C0; text-decoration: none; font-weight: 700; font-size: .95rem; }
+header nav a:hover { color: #fff; text-decoration: underline; }
+.fwrap { max-width: 860px; margin: 0 auto 16px; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 20px; text-align: left; }
+.fwrap b { display: block; margin-bottom: 8px; color: #1D2236; }
+.fwrap p { margin: 0; }
+.fwrap a { display: block; color: #1E2F73; text-decoration: none; margin-bottom: 6px; }
+.fwrap a:hover { color: #E9780F; }
+footer .copy { border-top: 1px solid #F1D7B5; padding-top: 16px; margin: 0; }
+@media (max-width: 600px) { .fwrap { grid-template-columns: 1fr; } }
 @media (max-width: 600px) { h1 { font-size: 1.45rem; } }
 </style>
 <script type="application/ld+json">
@@ -44,7 +55,7 @@ footer a { color: #1E2F73; }
 </head>
 <body>
 <header>
-<a class="logo" href="/">Prompt Seen</a>
+<div class="hwrap"><a class="logo" href="/">Prompt Seen</a><nav><a href="/">Home</a><a href="/#trending">Trending</a><a href="/#couple">Couple</a><a href="/#girls">Girls</a><a href="/#boys">Boys</a><a href="https://promptseeen.com/">Main Site</a></nav></div>
 <p>Free AI photo prompts to copy, paste and create</p>
 </header>
 <nav class="crumb"><a href="/">All prompts</a></nav>
@@ -88,7 +99,8 @@ footer a { color: #1E2F73; }
 <p><a href="/">Back to all prompts</a></p>
 </main>
 <footer>
-<p>Prompt Seen, free AI photo prompts. Main site: <a href="https://promptseeen.com/">promptseeen.com</a></p>
+<div class="fwrap"><div><b>Prompt Seen</b><p>Free copy-paste AI photo prompts for ChatGPT and Gemini. Pick a look, copy the prompt, paste it with your photo, and create your picture. No sign-up, no payment.</p></div><div><b>Browse</b><a href="/#trending">Trending</a><a href="/#couple">Couple</a><a href="/#girls">Girls</a><a href="/#boys">Boys</a></div><div><b>About</b><a href="/about/">About Prompt Seen</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="https://promptseeen.com/">Main site: promptseeen.com</a></div></div>
+<p class="copy">© 2026 Prompt Seen. All prompts are free to copy.</p>
 </footer>
 <script>
 document.querySelectorAll('.copy').forEach(function(b){
