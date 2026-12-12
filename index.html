@@ -26,8 +26,9 @@ main{max-width:920px;margin:0 auto;padding:44px 24px 64px}
 .pills{margin:18px 0 6px}.pills span{display:inline-block;background:#fff1e5;color:#d95400;border:1px solid #f7d9c0;border-radius:999px;padding:4px 14px;font-size:13px;font-weight:600;margin-right:8px}
 h2.sec{font-size:28px;margin:52px 0 6px}
 .sub{color:#7b8190;margin:0 0 22px}
-.postrow{display:flex;gap:20px;background:#fff;border:1px solid #ece4da;border-radius:16px;padding:16px;margin-bottom:16px;align-items:center}
-.postrow img{width:220px;height:124px;object-fit:cover;border-radius:10px;flex:none;background:#fff1e5}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.postrow{display:flex;flex-direction:column;background:#fff;border:1px solid #ece4da;border-radius:16px;padding:14px}
+.postrow img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:#fff1e5;margin-bottom:12px}
 .tag{display:inline-block;background:#fff1e5;color:#d95400;font-size:12px;font-weight:700;border-radius:6px;padding:2px 10px;text-transform:uppercase;letter-spacing:.04em}
 .postrow h3{font-size:20px;margin:8px 0 6px}
 .postrow p{margin:0 0 8px;font-size:14.5px;color:#4f545f;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -58,7 +59,7 @@ footer .cols{max-width:920px;margin:0 auto;display:flex;gap:48px;flex-wrap:wrap}
 footer h4{color:#fff;font-family:"Plus Jakarta Sans",sans-serif;margin:0 0 12px}
 footer a{display:block;margin-bottom:8px;font-size:14.5px}footer a:hover{color:#ffb27a}
 footer .copy-line{max-width:920px;margin:28px auto 0;font-size:13px;color:#8e9bb3;border-top:1px solid #2a3a5f;padding-top:16px}
-@media(max-width:640px){.postrow{flex-direction:column;align-items:stretch}.postrow img{width:100%;height:auto;aspect-ratio:16/9}.hero h1{font-size:30px}}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.grid{grid-template-columns:1fr}.hero h1{font-size:30px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Prompt Seen", "url": "https://promptseeen.github.io/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Prompt Seen?", "acceptedAnswer": {"@type": "Answer", "text": "Prompt Seen is a free library of AI photo prompts for ChatGPT and Gemini. Every post shows 5 looks with the exact prompt under each one, so you can copy, paste and create your own picture."}}, {"@type": "Question", "name": "Will the photo still look like me?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every prompt tells the AI to keep your face exactly the same and change only the outfit, light and background."}}, {"@type": "Question", "name": "Are the prompts free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, all of them. No sign-up, no card, nothing to unlock."}}, {"@type": "Question", "name": "Which AI tool should I use?", "acceptedAnswer": {"@type": "Answer", "text": "ChatGPT and Google Gemini both work well with these prompts. Upload one clear photo, paste the prompt, and send it."}}]}]}</script>
 </head>
@@ -75,6 +76,7 @@ footer .copy-line{max-width:920px;margin:28px auto 0;font-size:13px;color:#8e9bb
 
 <h2 class="sec" id="latest">Latest posts</h2>
 <p class="sub">Every post shows 5 looks with the full prompt under each one. Copy it, add your photo and the face stays the same.</p>
+<div class="grid">
 <a class="postrow" href="/posts/lucia-jason-gta-6-couple-ai-photo-prompts/"><img src="/images/lucia-jason-gta-6-couple-ai-photo-prompts.svg" alt="Prompt Seen Lucia and Jason GTA 6 Couple AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Couple Prompts</span><h3>Lucia and Jason GTA 6 Couple AI Photo Prompts: 5 Looks</h3><p>Lucia and Jason GTA 6 couple AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt turns your couple photo into a Vice City love story scene, while keeping both faces exactly the same.</p><span class="meta">Dec 12, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
 <a class="postrow" href="/posts/gta-6-poster-cover-ai-photo-prompts/"><img src="/images/gta-6-poster-cover-ai-photo-prompts.svg" alt="Prompt Seen GTA 6 Poster Cover AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Trending Prompts</span><h3>GTA 6 Poster Cover AI Photo Prompts: 5 Looks</h3><p>GTA 6 poster cover AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt turns your photo into a bold game poster with a Vice City skyline, while keeping your face exactly the same.</p><span class="meta">Dec 12, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
 <a class="postrow" href="/posts/christmas-girl-ai-photo-prompts/"><img src="/images/christmas-girl-ai-photo-prompts.svg" alt="Prompt Seen Christmas Girl AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Girls Prompts</span><h3>Christmas Girl AI Photo Prompts: 5 Looks</h3><p>Christmas girl AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt creates a warm festive portrait with tree lights and holiday styling, while keeping your face exactly the same.</p><span class="meta">Dec 12, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
@@ -100,6 +102,7 @@ footer .copy-line{max-width:920px;margin:28px auto 0;font-size:13px;color:#8e9bb
 <a class="postrow" href="/posts/prompt-seen-attitude-boy-ai-photo-prompts/"><img src="/images/prompt-seen-attitude-boy-ai-photo-prompts.svg" alt="Prompt Seen Attitude Boy AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Boys Prompts</span><h3>Attitude Boy AI Photo Prompts: 5 Looks</h3><p>Attitude boy AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt gives you a bold confident street style portrait, while keeping your face exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
 <a class="postrow" href="/posts/gemini-boy-photo-prompts/"><img src="/images/gemini-boy-photo-prompts.svg" alt="Prompt Seen Gemini Boy AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Boys Prompts</span><h3>Gemini Boy AI Photo Prompts: 5 Looks</h3><p>Gemini boy AI photo prompts to copy and paste in Gemini or ChatGPT. Each prompt creates a cinematic stylish portrait of you, while keeping your face exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
 
+</div>
 <h2 class="sec">Choose a category</h2>
 <p class="sub">Four places to start: trending, couple, girls and boys prompts.</p>
 <div class="cats"><a class="catcard" id="trending" href="#latest"><h3>Trending Prompts</h3><p>7 prompt collections, 5 looks in each.</p></a><a class="catcard" id="couple" href="#latest"><h3>Couple Prompts</h3><p>5 prompt collections, 5 looks in each.</p></a><a class="catcard" id="girls" href="#latest"><h3>Girls Prompts</h3><p>6 prompt collections, 5 looks in each.</p></a><a class="catcard" id="boys" href="#latest"><h3>Boys Prompts</h3><p>6 prompt collections, 5 looks in each.</p></a></div>
