@@ -2,116 +2,135 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="La7g1TcgEnegmsUc6M7CjIsu9fY596uPSsP0vNST4og">
 <meta name="google-site-verification" content="qmCoBPaW7N9NzJCQ7ewsqyqtJUg5aLYWAkPIqIhzPQA">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<title>Prompt Seen: Free AI Photo Prompts to Copy, Paste and Create</title>
-<meta name="description" content="Prompt Seen is a free library of copy-paste AI photo prompts for ChatGPT and Gemini. Pick a look, copy the prompt, and create your picture. No sign-up.">
+<title>Prompt Seen: Free AI Photo Prompts to Copy and Paste</title>
+<meta name="description" content="Prompt Seen is a free library of AI photo prompts for ChatGPT and Gemini. 24 prompt collections with 5 looks each, 120 prompts in total, no sign-up.">
 <link rel="canonical" href="https://promptseeen.github.io/">
-<meta property="og:title" content="Prompt Seen: Free AI Photo Prompts to Copy, Paste and Create">
-<meta property="og:description" content="Prompt Seen is a free library of copy-paste AI photo prompts for ChatGPT and Gemini. Pick a look, copy the prompt, and create your picture. No sign-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <style>
-* { box-sizing: border-box; }
-body { font-family: Poppins, system-ui, sans-serif; margin: 0; color: #1D2236; background: #FFF4E6; line-height: 1.6; }
-a { color: #C25E0A; }
-a:hover { color: #E9780F; }
-header { background: #F27C26; color: #fff; padding: 28px 20px; text-align: center; }
-header a.logo { color: #fff; text-decoration: none; font-size: 1.4rem; font-weight: 800; }
-header p { margin: 8px auto 0; max-width: 640px; color: #FFF3E8; }
-nav.crumb { max-width: 860px; margin: 0 auto; padding: 16px 20px 0; font-size: .95rem; }
-main { max-width: 860px; margin: 0 auto; padding: 20px 20px 32px; }
-h1 { font-size: 1.8rem; line-height: 1.25; }
-h2 { margin-top: 36px; }
-.answer { background: #FFE2C0; border: 1px solid #F1D7B5; border-left: 4px solid #E9780F; border-radius: 12px; padding: 16px 18px; margin: 16px 0; }
-.hero { width: 100%; border-radius: 12px; margin: 12px 0 4px; }
-.look { background: #fff; border: 1px solid #F1D7B5; border-radius: 12px; padding: 18px; margin: 16px 0; }
-.look h2 { margin: 0 0 8px; font-size: 1.15rem; }
-.prompt { background: #FFE2C0; border: 1px dashed #F1D7B5; border-radius: 8px; padding: 12px; margin: 0 0 12px; white-space: pre-wrap; }
-.copy { background: #E97E1E; color: #fff; border: 0; border-radius: 999px; padding: 10px 20px; font-weight: 700; cursor: pointer; }
-.copy:hover { background: #C96A12; }
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin-top: 16px; }
-.card { border: 1px solid #F1D7B5; border-radius: 12px; padding: 16px; background: #fff; text-decoration: none; color: #1D2236; display: block; }
-.card b { display: block; margin-bottom: 4px; }
-.card span { color: #5E5A55; font-size: .92rem; }
-.card img { width: 100%; height: auto; border-radius: 8px; display: block; margin-bottom: 10px; }
-.btn { display: inline-block; margin-top: 16px; background: #E97E1E; color: #fff; padding: 12px 26px; border-radius: 999px; text-decoration: none; font-weight: 700; }
-.btn:hover { background: #C96A12; }
-footer { background: #F27C26; text-align: center; padding: 28px 20px 24px; color: #fff; font-size: .95rem; }
-footer a { color: #fff; }
-.hwrap { width: 100%; padding: 0 28px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
-header nav { display: flex; flex-wrap: wrap; gap: 4px 14px; }
-header nav a { color: #fff; text-decoration: none; font-weight: 700; font-size: .95rem; }
-header nav a:hover { color: #fff; text-decoration: underline; }
-.fwrap { max-width: 860px; margin: 0 auto 16px; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 20px; text-align: left; }
-.fwrap b { display: block; margin-bottom: 8px; color: #fff; }
-.fwrap p { margin: 0; }
-.fwrap a { display: block; color: #fff; text-decoration: none; margin-bottom: 6px; }
-.fwrap a:hover { color: #fff; text-decoration: underline; }
-footer .copy { border-top: 1px solid rgba(255,255,255,.4); padding-top: 16px; margin: 0; }
-header a.logo { display: inline-flex; align-items: center; gap: 10px; }
-header a.logo svg { width: 52px; height: 52px; display: block; }
-footer .flogo { display: inline-flex; align-items: center; gap: 9px; color: #fff; text-decoration: none; font-size: 1.35rem; font-weight: 800; margin-bottom: 10px; }
-footer .flogo svg { width: 44px; height: 44px; display: block; }
-@media (max-width: 600px) { .fwrap { grid-template-columns: 1fr; } }
-@media (max-width: 600px) { h1 { font-size: 1.45rem; } }
+*{box-sizing:border-box}body{margin:0;background:#fff8f1;color:#3d424d;font-family:Inter,system-ui,sans-serif;line-height:1.7}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;color:#17233d;line-height:1.25;margin:0}
+a{color:inherit;text-decoration:none}
+header{background:#fffdfa;border-bottom:1px solid #ece4da;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:22px;color:#17233d}
+nav a{margin-left:20px;font-weight:600;font-size:15px;color:#4f545f}nav a:hover{color:#ff6a00}
+main{max-width:920px;margin:0 auto;padding:44px 24px 64px}
+.hero h1{font-size:40px;font-weight:800}
+.hero p{font-size:17px;color:#4f545f;max-width:720px}
+.pills{margin:18px 0 6px}.pills span{display:inline-block;background:#fff1e5;color:#d95400;border:1px solid #f7d9c0;border-radius:999px;padding:4px 14px;font-size:13px;font-weight:600;margin-right:8px}
+h2.sec{font-size:28px;margin:52px 0 6px}
+.sub{color:#7b8190;margin:0 0 22px}
+.postrow{display:flex;gap:20px;background:#fff;border:1px solid #ece4da;border-radius:16px;padding:16px;margin-bottom:16px;align-items:center}
+.postrow img{width:220px;height:124px;object-fit:cover;border-radius:10px;flex:none;background:#fff1e5}
+.tag{display:inline-block;background:#fff1e5;color:#d95400;font-size:12px;font-weight:700;border-radius:6px;padding:2px 10px;text-transform:uppercase;letter-spacing:.04em}
+.postrow h3{font-size:20px;margin:8px 0 6px}
+.postrow p{margin:0 0 8px;font-size:14.5px;color:#4f545f;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta{font-size:13px;color:#7b8190}
+.read{color:#ff6a00;font-weight:700;font-size:14px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.catcard{background:#fff;border:1px solid #ece4da;border-radius:16px;padding:22px}
+.catcard h3{font-size:18px;margin-bottom:6px}.catcard p{margin:0;font-size:14px;color:#7b8190}
+.catcard:hover{border-color:#ffb27a}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.step{background:#fff;border:1px solid #ece4da;border-radius:16px;padding:22px}
+.step b.num{font-family:"Plus Jakarta Sans",sans-serif;font-size:26px;color:#ff6a00}
+.step h3{font-size:16px;margin:8px 0 6px}.step p{margin:0;font-size:14px;color:#4f545f}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.why .step b{color:#17233d}
+.faq p{margin:0 0 16px}.faq b{color:#17233d}
+.answer{background:#fff;border-left:4px solid #ff6a00;border-radius:10px;padding:16px 20px}
+.heroimg{width:100%;border-radius:16px;margin-bottom:24px}
+.look{background:#fff;border:1px solid #ece4da;border-radius:16px;padding:20px;margin-bottom:20px}
+.look h2{font-size:21px;margin-bottom:12px}
+.lookimg{width:100%;max-width:420px;border-radius:12px;display:block;margin:0 auto 14px}
+.prompt{background:#fff7f0;border:1px solid #f3ece3;border-radius:10px;padding:14px 16px;font-size:14.5px}
+.copy{background:#ff6a00;color:#fff;border:0;border-radius:8px;padding:10px 22px;font-weight:700;cursor:pointer;margin-top:12px}
+.copy:hover{background:#d95400}
+.crumb{max-width:920px;margin:18px auto 0;padding:0 24px;font-size:14px;color:#7b8190}
+footer{background:#17233d;color:#c6cddc;padding:44px 28px;margin-top:20px}
+footer .cols{max-width:920px;margin:0 auto;display:flex;gap:48px;flex-wrap:wrap}
+footer h4{color:#fff;font-family:"Plus Jakarta Sans",sans-serif;margin:0 0 12px}
+footer a{display:block;margin-bottom:8px;font-size:14.5px}footer a:hover{color:#ffb27a}
+footer .copy-line{max-width:920px;margin:28px auto 0;font-size:13px;color:#8e9bb3;border-top:1px solid #2a3a5f;padding-top:16px}
+@media(max-width:640px){.postrow{flex-direction:column;align-items:stretch}.postrow img{width:100%;height:auto;aspect-ratio:16/9}.hero h1{font-size:30px}}
 </style>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Prompt Seen?", "acceptedAnswer": {"@type": "Answer", "text": "Prompt Seen is a free library of copy-paste AI photo prompts. You copy a prompt, paste it with your photo in ChatGPT or Gemini, and the AI creates a new photo in that style while keeping your face the same."}}, {"@type": "Question", "name": "Is Prompt Seen free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every prompt on this site is free to copy, with no account and no payment."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. You do not need to sign up anywhere. Copy a prompt and use it straight away."}}, {"@type": "Question", "name": "Which apps work with these prompts?", "acceptedAnswer": {"@type": "Answer", "text": "ChatGPT and Gemini. Most prompts also work in other image tools, but the result can look different."}}, {"@type": "Question", "name": "Will my face stay the same?", "acceptedAnswer": {"@type": "Answer", "text": "If you keep the face line in the prompt and use a clear, front-facing photo, the AI keeps your face the same while it changes the scene."}}]}]}
-</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Prompt Seen", "url": "https://promptseeen.github.io/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Prompt Seen?", "acceptedAnswer": {"@type": "Answer", "text": "Prompt Seen is a free library of AI photo prompts for ChatGPT and Gemini. Every post shows 5 looks with the exact prompt under each one, so you can copy, paste and create your own picture."}}, {"@type": "Question", "name": "Will the photo still look like me?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every prompt tells the AI to keep your face exactly the same and change only the outfit, light and background."}}, {"@type": "Question", "name": "Are the prompts free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, all of them. No sign-up, no card, nothing to unlock."}}, {"@type": "Question", "name": "Which AI tool should I use?", "acceptedAnswer": {"@type": "Answer", "text": "ChatGPT and Google Gemini both work well with these prompts. Upload one clear photo, paste the prompt, and send it."}}]}]}</script>
 </head>
 <body>
 <header>
 <div class="hwrap"><a class="logo" href="/"><svg viewBox="0 0 64 64" role="img" aria-label="Prompt Seen logo"><circle cx="32" cy="32" r="31" fill="#E97E1E"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 7v6"/><path d="M21 16h22a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6h-6l-5 6-5-6h-6a6 6 0 0 1-6-6V22a6 6 0 0 1 6-6z"/><path d="M8 25v10M56 25v10"/></g><g fill="none" stroke="#fff" stroke-width="2.5"><path d="M20 27q12-9 24 0-12 9-24 0z"/><circle cx="32" cy="27" r="4"/><path d="M18 37h28" stroke-linecap="round"/></g></svg><span>Prompt Seen</span></a><nav><a href="/">Home</a><a href="/#trending">Trending</a><a href="/#couple">Couple</a><a href="/#girls">Girls</a><a href="/#boys">Boys</a><a href="https://promptseeen.com/">Main Site</a></nav></div>
 </header>
 <main>
-<h1>Prompt Seen: Free AI Photo Prompts to Copy, Paste and Create</h1>
-<div class="answer"><b>Quick answer:</b> Prompt Seen is a free library of copy-paste AI photo prompts for ChatGPT and Gemini. This site has 24 prompt collections with 5 prompts in each, 120 prompts in total, all free with no sign-up. Open a collection, copy a prompt, paste it with your photo, and create your new picture.</div>
-<p>Prompt Seen is a free library of copy-paste AI photo prompts. Pick a look, copy the prompt, paste it with your photo in ChatGPT or Gemini, and create your new picture. No sign-up, no payment.</p>
-<h2 id="trending">Trending</h2>
-<div class="cards">
-<a class="card" href="/posts/new-year-2027-ai-photo-prompts/"><img src="/images/new-year-2027-ai-photo-prompts.svg" alt="New Year 2027 AI photo prompts, Prompt Seen" loading="lazy"><b>New Year 2027 AI Photo Prompts: 5 Looks</b><span>Festive looks for the new year</span></a><a class="card" href="/posts/viral-spiderman-ai-photo-prompts/"><img src="/images/viral-spiderman-ai-photo-prompts.svg" alt="Spider-Man AI photo prompts, Prompt Seen" loading="lazy"><b>Spider-Man AI Photo Prompts: 5 Looks</b><span>Superhero style portraits</span></a><a class="card" href="/posts/sheru-bhai-ai-photo-prompt/"><img src="/images/sheru-bhai-ai-photo-prompt.svg" alt="Sheru Bhai AI photo prompt, Prompt Seen" loading="lazy"><b>Sheru Bhai AI Photo Prompt: 5 Looks</b><span>Warm desi street looks</span></a>
-<a class="card" href="/posts/gta-6-vice-city-ai-photo-prompts/"><img src="/images/gta-6-vice-city-ai-photo-prompts.svg" alt="Prompt Seen GTA 6 Vice City AI photo prompts" loading="lazy"><b>GTA 6 Vice City AI Photo Prompts: 5 Looks</b><span>Neon Vice City game looks</span></a><a class="card" href="/posts/80s-ai-photo-prompts/"><img src="/images/80s-ai-photo-prompts.svg" alt="Prompt Seen 80s AI photo prompts" loading="lazy"><b>80s AI Photo Prompts: 5 Retro Looks</b><span>Retro film grain portraits</span></a><a class="card" href="/posts/vibe-city-ai-photo-prompts/"><img src="/images/vibe-city-ai-photo-prompts.svg" alt="Prompt Seen Vibe City AI photo prompts" loading="lazy"><b>Vibe City AI Photo Prompts: 5 Looks</b><span>Dreamy neon city scenes</span></a>
-<a class="card" href="/posts/gta-6-poster-cover-ai-photo-prompts/"><img src="/images/gta-6-poster-cover-ai-photo-prompts.svg" alt="Prompt Seen GTA 6 poster cover AI photo prompts" loading="lazy"><b>GTA 6 Poster Cover AI Photo Prompts: 5 Looks</b><span>Your face on a game poster</span></a>
-</div>
-<h2 id="couple">Couple</h2>
-<div class="cards">
-<a class="card" href="/posts/polaroid-couple-photo-prompt/"><img src="/images/polaroid-couple-photo-prompt.svg" alt="Polaroid couple photo prompt, Prompt Seen" loading="lazy"><b>Polaroid Couple Photo Prompt: 5 Looks</b><span>Warm polaroid couple portraits</span></a>
-<a class="card" href="/posts/goa-scooty-ride-couple-selfie-ai-photo-prompt/"><img src="/images/goa-scooty-ride-couple-selfie-ai-photo-prompt.svg" alt="Prompt Seen Goa scooty ride couple AI photo prompts" loading="lazy"><b>Goa Scooty Ride Couple AI Photo Prompts: 5 Looks</b><span>Sunny Goa holiday couple looks</span></a><a class="card" href="/posts/misty-toy-train-couple-selfie-ai-photo-prompt/"><img src="/images/misty-toy-train-couple-selfie-ai-photo-prompt.svg" alt="Prompt Seen misty toy train couple AI photo prompts" loading="lazy"><b>Misty Toy Train Couple AI Photo Prompts: 5 Looks</b><span>Foggy hill station couple looks</span></a><a class="card" href="/posts/aesthetic-couple-eyes-photo-prompt/"><img src="/images/aesthetic-couple-eyes-photo-prompt.svg" alt="Prompt Seen aesthetic couple eyes AI photo prompts" loading="lazy"><b>Aesthetic Couple Eyes AI Photo Prompts: 5 Looks</b><span>Dreamy close-up couple gazes</span></a>
-<a class="card" href="/posts/lucia-jason-gta-6-couple-ai-photo-prompts/"><img src="/images/lucia-jason-gta-6-couple-ai-photo-prompts.svg" alt="Prompt Seen Lucia Jason GTA 6 couple AI photo prompts" loading="lazy"><b>Lucia and Jason GTA 6 Couple AI Photo Prompts: 5 Looks</b><span>Vice City couple love story</span></a>
-</div>
-<h2 id="girls">Girls</h2>
-<div class="cards">
-<a class="card" href="/posts/instagram-gemini-girl-baddie-ai-photo-prompts/"><img src="/images/instagram-gemini-girl-baddie-ai-photo-prompts.svg" alt="Gemini girl baddie AI photo prompts, Prompt Seen" loading="lazy"><b>Gemini Girl Baddie AI Photo Prompts: 5 Looks</b><span>Bold baddie looks for Instagram</span></a><a class="card" href="/posts/aesthetic-girls-photo-prompt/"><img src="/images/aesthetic-girls-photo-prompt.svg" alt="Aesthetic girls photo prompt, Prompt Seen" loading="lazy"><b>Aesthetic Girls Photo Prompt: 5 Looks</b><span>Soft aesthetic portraits</span></a>
-<a class="card" href="/posts/mirror-ai-photo-prompt-for-girls/"><img src="/images/mirror-ai-photo-prompt-for-girls.svg" alt="Prompt Seen mirror AI photo prompts for girls" loading="lazy"><b>Mirror AI Photo Prompts for Girls: 5 Looks</b><span>Aesthetic mirror selfie scenes</span></a><a class="card" href="/posts/bangle-collage-ai-photo-prompt-for-girls/"><img src="/images/bangle-collage-ai-photo-prompt-for-girls.svg" alt="Prompt Seen bangle collage AI photo prompts for girls" loading="lazy"><b>Bangle Collage AI Photo Prompts for Girls: 5 Looks</b><span>Festive bangle collage frames</span></a><a class="card" href="/posts/girl-lehenga-ai-photo-prompts/"><img src="/images/girl-lehenga-ai-photo-prompts.svg" alt="Prompt Seen girl lehenga AI photo prompts" loading="lazy"><b>Girl Lehenga AI Photo Prompts: 5 Looks</b><span>Elegant lehenga wedding looks</span></a>
-<a class="card" href="/posts/christmas-girl-ai-photo-prompts/"><img src="/images/christmas-girl-ai-photo-prompts.svg" alt="Prompt Seen Christmas girl AI photo prompts" loading="lazy"><b>Christmas Girl AI Photo Prompts: 5 Looks</b><span>Festive tree lights and Santa hat</span></a>
-</div>
-<h2 id="boys">Boys</h2>
-<div class="cards">
-<a class="card" href="/posts/1980s-boys-ai-photo-prompts/"><img src="/images/1980s-boys-ai-photo-prompts.svg" alt="1980s boys AI photo prompts, Prompt Seen" loading="lazy"><b>1980s Boys AI Photo Prompts: 5 Looks</b><span>Retro 80s style for boys</span></a><a class="card" href="/posts/gemini-aesthetic-photo-editing-prompts-for-boys/"><img src="/images/gemini-aesthetic-photo-editing-prompts-for-boys.svg" alt="Gemini aesthetic photo prompts for boys, Prompt Seen" loading="lazy"><b>Gemini Aesthetic Photo Prompts for Boys: 5 Looks</b><span>Clean aesthetic edits for boys</span></a><a class="card" href="/posts/cinematic-black-white-boy-ai-photo-prompts/"><img src="/images/cinematic-black-white-boy-ai-photo-prompts.svg" alt="Cinematic black and white photo prompts for boys, Prompt Seen" loading="lazy"><b>Cinematic Black and White Photo Prompts for Boys: 5 Looks</b><span>Moody black and white portraits</span></a>
-<a class="card" href="/posts/nike-loft-jump-boy-ai-photo-prompts/"><img src="/images/nike-loft-jump-boy-ai-photo-prompts.svg" alt="Prompt Seen Nike loft jump boy AI photo prompts" loading="lazy"><b>Nike Loft Jump Boy AI Photo Prompts: 5 Looks</b><span>Sporty mid-air jump shots</span></a><a class="card" href="/posts/prompt-seen-attitude-boy-ai-photo-prompts/"><img src="/images/prompt-seen-attitude-boy-ai-photo-prompts.svg" alt="Prompt Seen attitude boy AI photo prompts" loading="lazy"><b>Attitude Boy AI Photo Prompts: 5 Looks</b><span>Bold confident street portraits</span></a><a class="card" href="/posts/gemini-boy-photo-prompts/"><img src="/images/gemini-boy-photo-prompts.svg" alt="Prompt Seen Gemini boy AI photo prompts" loading="lazy"><b>Gemini Boy AI Photo Prompts: 5 Looks</b><span>Cinematic stylish boy portraits</span></a>
+<section class="hero">
+<h1>Prompt Seen: Free AI Photo Prompts You Can Copy and Paste</h1>
+<p>Pick a photo style you like, copy the prompt and paste it into ChatGPT or Gemini with your picture. Trending, couple, girls and boys looks, all free, and your face stays exactly the same.</p>
+<div class="pills"><span>100% free</span><span>No sign-up</span><span>24 collections</span><span>120 prompts</span></div>
+</section>
 
+<h2 class="sec" id="latest">Latest posts</h2>
+<p class="sub">Every post shows 5 looks with the full prompt under each one. Copy it, add your photo and the face stays the same.</p>
+<a class="postrow" href="/posts/lucia-jason-gta-6-couple-ai-photo-prompts/"><img src="/images/lucia-jason-gta-6-couple-ai-photo-prompts.svg" alt="Prompt Seen Lucia and Jason GTA 6 Couple AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Couple Prompts</span><h3>Lucia and Jason GTA 6 Couple AI Photo Prompts: 5 Looks</h3><p>Lucia and Jason GTA 6 couple AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt turns your couple photo into a Vice City love story scene, while keeping both faces exactly the same.</p><span class="meta">Dec 12, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/gta-6-poster-cover-ai-photo-prompts/"><img src="/images/gta-6-poster-cover-ai-photo-prompts.svg" alt="Prompt Seen GTA 6 Poster Cover AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Trending Prompts</span><h3>GTA 6 Poster Cover AI Photo Prompts: 5 Looks</h3><p>GTA 6 poster cover AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt turns your photo into a bold game poster with a Vice City skyline, while keeping your face exactly the same.</p><span class="meta">Dec 12, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/christmas-girl-ai-photo-prompts/"><img src="/images/christmas-girl-ai-photo-prompts.svg" alt="Prompt Seen Christmas Girl AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Girls Prompts</span><h3>Christmas Girl AI Photo Prompts: 5 Looks</h3><p>Christmas girl AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt creates a warm festive portrait with tree lights and holiday styling, while keeping your face exactly the same.</p><span class="meta">Dec 12, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/new-year-2027-ai-photo-prompts/"><img src="/images/new-year-2027-ai-photo-prompts.svg" alt="Prompt Seen New Year 2027 AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Trending Prompts</span><h3>New Year 2027 AI Photo Prompts: 5 Looks</h3><p>New Year 2027 AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt turns one photo into a New Year scene: a rooftop midnight countdown, a golden 2027 studio portrait, a snowy street, a fireworks beach party, or a cozy home celebration. All 5 prompts are free, with no sign-up.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/viral-spiderman-ai-photo-prompts/"><img src="/images/viral-spiderman-ai-photo-prompts.svg" alt="Prompt Seen Spider-Man AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Trending Prompts</span><h3>Spider-Man AI Photo Prompts: 5 Looks</h3><p>Spider-Man style AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt turns your photo into a superhero scene: a rooftop web swing, a masked close-up, a night city leap, a classroom reveal, or a sunset swing. No costume needed, the prompt describes the suit for you. All 5 prompts are free, with no sign-up.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/sheru-bhai-ai-photo-prompt/"><img src="/images/sheru-bhai-ai-photo-prompt.svg" alt="Prompt Seen Sheru Bhai AI Photo Prompt: 5 Looks" loading="lazy"><div><span class="tag">Trending Prompts</span><h3>Sheru Bhai AI Photo Prompt: 5 Looks</h3><p>Sheru Bhai AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt turns your photo into a warm desi street scene: a chai stall at dawn, a rooftop with kites, a monsoon walk, an old library portrait, or an evening bike ride. All 5 prompts are free, with no sign-up, and each prompt asks the AI to keep your face exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/gta-6-vice-city-ai-photo-prompts/"><img src="/images/gta-6-vice-city-ai-photo-prompts.svg" alt="Prompt Seen GTA 6 Vice City AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Trending Prompts</span><h3>GTA 6 Vice City AI Photo Prompts: 5 Looks</h3><p>GTA 6 Vice City AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt puts you inside a neon Vice City scene, from beach roads at sunset to a sports car under palm trees, while keeping your face exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/80s-ai-photo-prompts/"><img src="/images/80s-ai-photo-prompts.svg" alt="Prompt Seen 80s AI Photo Prompts: 5 Retro Looks" loading="lazy"><div><span class="tag">Trending Prompts</span><h3>80s AI Photo Prompts: 5 Retro Looks</h3><p>80s AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt restyles your photo with retro outfits, film grain and warm vintage colors, while keeping your face exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/vibe-city-ai-photo-prompts/"><img src="/images/vibe-city-ai-photo-prompts.svg" alt="Prompt Seen Vibe City AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Trending Prompts</span><h3>Vibe City AI Photo Prompts: 5 Looks</h3><p>Vibe City AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt places you in a dreamy glowing city scene with neon lights and evening skies, while keeping your face exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/polaroid-couple-photo-prompt/"><img src="/images/polaroid-couple-photo-prompt.svg" alt="Prompt Seen Polaroid Couple Photo Prompt: 5 Looks" loading="lazy"><div><span class="tag">Couple Prompts</span><h3>Polaroid Couple Photo Prompt: 5 Looks</h3><p>Polaroid couple AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt turns your couple photo into a warm Polaroid-style moment: golden hour, a rainy day, a coffee shop, a beach sunset, or fairy lights. All 5 prompts are free, with no sign-up, and each prompt asks the AI to keep both faces exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/goa-scooty-ride-couple-selfie-ai-photo-prompt/"><img src="/images/goa-scooty-ride-couple-selfie-ai-photo-prompt.svg" alt="Prompt Seen Goa Scooty Ride Couple AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Couple Prompts</span><h3>Goa Scooty Ride Couple AI Photo Prompts: 5 Looks</h3><p>Goa scooty ride couple AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt turns your couple photo into a sunny Goa holiday scene, while keeping both faces exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/misty-toy-train-couple-selfie-ai-photo-prompt/"><img src="/images/misty-toy-train-couple-selfie-ai-photo-prompt.svg" alt="Prompt Seen Misty Toy Train Couple AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Couple Prompts</span><h3>Misty Toy Train Couple AI Photo Prompts: 5 Looks</h3><p>Misty toy train couple AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt turns your couple photo into a foggy hill station journey, while keeping both faces exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/aesthetic-couple-eyes-photo-prompt/"><img src="/images/aesthetic-couple-eyes-photo-prompt.svg" alt="Prompt Seen Aesthetic Couple Eyes AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Couple Prompts</span><h3>Aesthetic Couple Eyes AI Photo Prompts: 5 Looks</h3><p>Aesthetic couple eyes AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt creates a dreamy close-up of a couple looking at each other, while keeping both faces exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/instagram-gemini-girl-baddie-ai-photo-prompts/"><img src="/images/instagram-gemini-girl-baddie-ai-photo-prompts.svg" alt="Prompt Seen Gemini Girl Baddie AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Girls Prompts</span><h3>Gemini Girl Baddie AI Photo Prompts: 5 Looks</h3><p>Gemini girl baddie AI photo prompts to copy and paste in Gemini or ChatGPT. Each prompt turns your selfie into a bold Instagram-ready look: a mirror selfie, a rooftop sunset, a cafe, a night street, or a car selfie. All 5 prompts are free, with no sign-up.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/aesthetic-girls-photo-prompt/"><img src="/images/aesthetic-girls-photo-prompt.svg" alt="Prompt Seen Aesthetic Girls Photo Prompt: 5 Looks" loading="lazy"><div><span class="tag">Girls Prompts</span><h3>Aesthetic Girls Photo Prompt: 5 Looks</h3><p>Aesthetic girls AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt turns your photo into a soft, calm scene: window light, a flower field, a bookstore corner, a rainy window, or a sunset meadow. All 5 prompts are free, with no sign-up.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/mirror-ai-photo-prompt-for-girls/"><img src="/images/mirror-ai-photo-prompt-for-girls.svg" alt="Prompt Seen Mirror AI Photo Prompts for Girls: 5 Looks" loading="lazy"><div><span class="tag">Girls Prompts</span><h3>Mirror AI Photo Prompts for Girls: 5 Looks</h3><p>Mirror AI photo prompts for girls to copy and paste in ChatGPT or Gemini. Each prompt creates an aesthetic mirror selfie scene with soft light, while keeping your face exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/bangle-collage-ai-photo-prompt-for-girls/"><img src="/images/bangle-collage-ai-photo-prompt-for-girls.svg" alt="Prompt Seen Bangle Collage AI Photo Prompts for Girls: 5 Looks" loading="lazy"><div><span class="tag">Girls Prompts</span><h3>Bangle Collage AI Photo Prompts for Girls: 5 Looks</h3><p>Bangle collage AI photo prompts for girls to copy and paste in ChatGPT or Gemini. Each prompt creates a festive collage with colorful bangles and traditional styling, while keeping your face exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/girl-lehenga-ai-photo-prompts/"><img src="/images/girl-lehenga-ai-photo-prompts.svg" alt="Prompt Seen Girl Lehenga AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Girls Prompts</span><h3>Girl Lehenga AI Photo Prompts: 5 Looks</h3><p>Girl lehenga AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt styles you in an elegant lehenga at a festive venue, while keeping your face exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/1980s-boys-ai-photo-prompts/"><img src="/images/1980s-boys-ai-photo-prompts.svg" alt="Prompt Seen 1980s Boys AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Boys Prompts</span><h3>1980s Boys AI Photo Prompts: 5 Looks</h3><p>1980s boys AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt turns your photo into a retro 80s scene: a studio portrait, a neon arcade night, a vintage car cruise, a cassette close-up, or a disco dance floor. All 5 prompts are free, with no sign-up, and each prompt asks the AI to keep your face exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/gemini-aesthetic-photo-editing-prompts-for-boys/"><img src="/images/gemini-aesthetic-photo-editing-prompts-for-boys.svg" alt="Prompt Seen Gemini Aesthetic Photo Prompts for Boys: 5 Looks" loading="lazy"><div><span class="tag">Boys Prompts</span><h3>Gemini Aesthetic Photo Prompts for Boys: 5 Looks</h3><p>Gemini aesthetic AI photo prompts for boys, to copy and paste in Gemini or ChatGPT. Each prompt turns your photo into a clean, minimal scene: a studio portrait, a quiet street, a golden hour field, a library, or an ocean breeze. All 5 prompts are free, with no sign-up.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/cinematic-black-white-boy-ai-photo-prompts/"><img src="/images/cinematic-black-white-boy-ai-photo-prompts.svg" alt="Prompt Seen Cinematic Black and White Photo Prompts for Boys: 5 Looks" loading="lazy"><div><span class="tag">Boys Prompts</span><h3>Cinematic Black and White Photo Prompts for Boys: 5 Looks</h3><p>Cinematic black and white AI photo prompts for boys, to copy and paste in ChatGPT or Gemini. Each prompt turns your photo into a dramatic black and white scene: shadows, a rainy noir street, window light, a staircase silhouette, or smoke and light. All 5 prompts are free, with no sign-up.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/nike-loft-jump-boy-ai-photo-prompts/"><img src="/images/nike-loft-jump-boy-ai-photo-prompts.svg" alt="Prompt Seen Nike Loft Jump Boy AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Boys Prompts</span><h3>Nike Loft Jump Boy AI Photo Prompts: 5 Looks</h3><p>Nike loft jump boy AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt freezes you mid-jump in a sporty urban scene, while keeping your face exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/prompt-seen-attitude-boy-ai-photo-prompts/"><img src="/images/prompt-seen-attitude-boy-ai-photo-prompts.svg" alt="Prompt Seen Attitude Boy AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Boys Prompts</span><h3>Attitude Boy AI Photo Prompts: 5 Looks</h3><p>Attitude boy AI photo prompts to copy and paste in ChatGPT or Gemini. Each prompt gives you a bold confident street style portrait, while keeping your face exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+<a class="postrow" href="/posts/gemini-boy-photo-prompts/"><img src="/images/gemini-boy-photo-prompts.svg" alt="Prompt Seen Gemini Boy AI Photo Prompts: 5 Looks" loading="lazy"><div><span class="tag">Boys Prompts</span><h3>Gemini Boy AI Photo Prompts: 5 Looks</h3><p>Gemini boy AI photo prompts to copy and paste in Gemini or ChatGPT. Each prompt creates a cinematic stylish portrait of you, while keeping your face exactly the same.</p><span class="meta">Dec 11, 2026 &middot; 5 min read</span> &nbsp;<span class="read">Read the post &rarr;</span></div></a>
+
+<h2 class="sec">Choose a category</h2>
+<p class="sub">Four places to start: trending, couple, girls and boys prompts.</p>
+<div class="cats"><a class="catcard" id="trending" href="#latest"><h3>Trending Prompts</h3><p>7 prompt collections, 5 looks in each.</p></a><a class="catcard" id="couple" href="#latest"><h3>Couple Prompts</h3><p>5 prompt collections, 5 looks in each.</p></a><a class="catcard" id="girls" href="#latest"><h3>Girls Prompts</h3><p>6 prompt collections, 5 looks in each.</p></a><a class="catcard" id="boys" href="#latest"><h3>Boys Prompts</h3><p>6 prompt collections, 5 looks in each.</p></a></div>
+
+<h2 class="sec">What is Prompt Seen?</h2>
+<p><b>Prompt Seen is a free library where the prompts behind popular AI photos are written down for you</b>: the couple shots, the festival edits, the trending styles you keep seeing on Instagram. Everything here is free to copy.</p>
+<p>A prompt is the instruction you give ChatGPT or Gemini. It tells the tool what to change, where the light comes from and what sits behind you. Writing one from scratch takes many tries. Here that part is already done, and every prompt tells the AI to keep your face exactly the same.</p>
+<p>No login and nothing to install. Pick a look, copy it, paste it with your photo.</p>
+
+<h2 class="sec">How to use a prompt</h2>
+<p class="sub">Four simple steps, made for your phone.</p>
+<div class="steps">
+<div class="step"><b class="num">01</b><h3>Pick a look</h3><p>Open a post and choose the style you want. Every collection has 5 looks to try.</p></div>
+<div class="step"><b class="num">02</b><h3>Copy the prompt</h3><p>Press Copy prompt under the look. The whole prompt goes to your clipboard in one tap.</p></div>
+<div class="step"><b class="num">03</b><h3>Add your photo</h3><p>Open ChatGPT or Gemini, attach one clear photo of yourself, paste the prompt and send it.</p></div>
+<div class="step"><b class="num">04</b><h3>Fix what you don't like</h3><p>Change one thing at a time, like the outfit, the light or the background, and run it again.</p></div>
 </div>
 
-<h2>What is Prompt Seen?</h2>
-<p>Prompt Seen is a free website that gives you ready-made AI photo prompts. A prompt is a short text that tells an AI image app what kind of photo to make from your picture. You copy the text, paste it with your photo in ChatGPT or Gemini, and the app creates a new photo in that style. Your face stays the same, only the scene, outfit and mood change.</p>
-<h3>What you will find here</h3>
-<p>This site has 24 prompt collections with 5 prompts in each, 120 prompts in total. There are trending looks, couple looks, girls looks and boys looks. Every collection shows the result you can expect before you copy the prompt, and every prompt tells the AI to keep your face exactly the same.</p>
-<h3>Who is Prompt Seen for?</h3>
-<p>Prompt Seen is for anyone who wants a new profile photo, an Instagram post, a couple photo or a festive photo without a photoshoot or an editing app. You only need one clear photo of yourself and a free ChatGPT or Gemini account.</p>
-<h3>What Prompt Seen is not</h3>
-<p>Prompt Seen is not an app and not a photo editor. Nothing is installed and nothing is downloaded from this site except the pictures you create in ChatGPT or Gemini. The full library, with more than 100 prompt collections, is on our main site, promptseeen.com.</p>
-<h2>How to use a Prompt Seen prompt</h2>
-<ol>
-<li><b>Pick a look.</b> Browse the grid below and open the post that matches your mood.</li><li><b>Copy the prompt.</b> Tap the Copy prompt button on the look you like. The full text copies in one tap.</li><li><b>Paste it with your photo.</b> Open ChatGPT or Gemini, upload your photo, paste the prompt, and keep the line about keeping your face exactly the same.</li><li><b>Download and share.</b> Save your new picture and post it wherever you like.</li>
-</ol>
+<h2 class="sec">Why people use Prompt Seen</h2>
+<div class="why">
+<div class="step"><b>No sign-up</b><p>You don't need an account, an email or a card. Open a prompt, copy it and close the tab.</p></div>
+<div class="step"><b>Fresh prompts</b><p>New posts go up when a look is really trending, from GTA 6 to Christmas and New Year.</p></div>
+<div class="step"><b>Face stays the same</b><p>Every prompt starts with keeping your face exactly the same, so the result still looks like you.</p></div>
+<div class="step"><b>Made for your phone</b><p>Everything copies cleanly on mobile, because that is where most people use it.</p></div>
+</div>
 
-<h2>FAQ</h2>
-<p><b>What is Prompt Seen?</b><br>Prompt Seen is a free library of copy-paste AI photo prompts. You copy a prompt, paste it with your photo in ChatGPT or Gemini, and the AI creates a new photo in that style while keeping your face the same.</p><p><b>Is Prompt Seen free?</b><br>Yes. Every prompt on this site is free to copy, with no account and no payment.</p><p><b>Do I need an account?</b><br>No. You do not need to sign up anywhere. Copy a prompt and use it straight away.</p><p><b>Which apps work with these prompts?</b><br>ChatGPT and Gemini. Most prompts also work in other image tools, but the result can look different.</p><p><b>Will my face stay the same?</b><br>If you keep the face line in the prompt and use a clear, front-facing photo, the AI keeps your face the same while it changes the scene.</p>
+<h2 class="sec">Questions people ask</h2>
+<div class="faq"><p><b>What is Prompt Seen?</b><br>Prompt Seen is a free library of AI photo prompts for ChatGPT and Gemini. Every post shows 5 looks with the exact prompt under each one, so you can copy, paste and create your own picture.</p><p><b>Will the photo still look like me?</b><br>Yes. Every prompt tells the AI to keep your face exactly the same and change only the outfit, light and background.</p><p><b>Are the prompts free?</b><br>Yes, all of them. No sign-up, no card, nothing to unlock.</p><p><b>Which AI tool should I use?</b><br>ChatGPT and Google Gemini both work well with these prompts. Upload one clear photo, paste the prompt, and send it.</p></div>
 </main>
-<footer>
-<div class="fwrap"><div><a class="flogo" href="/"><svg viewBox="0 0 64 64" role="img" aria-label="Prompt Seen logo"><circle cx="32" cy="32" r="31" fill="#E97E1E"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 7v6"/><path d="M21 16h22a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6h-6l-5 6-5-6h-6a6 6 0 0 1-6-6V22a6 6 0 0 1 6-6z"/><path d="M8 25v10M56 25v10"/></g><g fill="none" stroke="#fff" stroke-width="2.5"><path d="M20 27q12-9 24 0-12 9-24 0z"/><circle cx="32" cy="27" r="4"/><path d="M18 37h28" stroke-linecap="round"/></g></svg><span>Prompt Seen</span></a><p>Free copy-paste AI photo prompts for ChatGPT and Gemini. Pick a look, copy the prompt, paste it with your photo, and create your picture. No sign-up, no payment.</p></div><div><b>Browse</b><a href="/#trending">Trending</a><a href="/#couple">Couple</a><a href="/#girls">Girls</a><a href="/#boys">Boys</a></div><div><b>About</b><a href="/about/">About Prompt Seen</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="https://promptseeen.com/">Main site: promptseeen.com</a></div></div>
-<p class="copy">© 2026 Prompt Seen. All prompts are free to copy.</p>
-</footer>
+<footer><div class="cols">
+<div style="max-width:320px"><h4>Prompt Seen</h4><p style="font-size:14.5px;margin:0">Free AI photo prompts to copy, paste and create. Pick a look, copy the prompt, add your photo, and keep your face exactly the same.</p></div>
+<div><h4>Browse</h4><a href="/#trending">Trending Prompts</a><a href="/#couple">Couple Prompts</a><a href="/#girls">Girls Prompts</a><a href="/#boys">Boys Prompts</a></div>
+<div><h4>About</h4><a href="/about/">About</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="https://promptseeen.com">Main site: promptseeen.com</a></div>
+</div><div class="copy-line">&copy; 2026 Prompt Seen. All prompts are free to copy and use.</div></footer>
 </body>
 </html>
